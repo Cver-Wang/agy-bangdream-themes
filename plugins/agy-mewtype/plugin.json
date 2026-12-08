@@ -1,0 +1,12 @@
+{
+  "name": "agy-mewtype",
+  "displayName": "梦限大霓虹 · Agy Mewtype",
+  "version": "1.0.3",
+  "description": "BanG Dream! 梦限大Mewtype（夢限大みゅーたいぷ / ゆめみた）赛博梦境少女乐队主题插件：深空霓虹青粉 ∞ 星轨舞台、全员 4× 动漫超分立绘、6 款全员动态 GIF 挂件 + 本地自定义 GIF 上传、所见即所得画廊控制面板与 Settings 自动避让。",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "打开梦限大 Mewtype 主题设置面板，切换舞台立绘或全员动态 GIF 挂件",
+    "调整梦限大 Mewtype 主题的赛博光符、电音音效或侧边栏思考动画",
+    "检查梦限大 Mewtype 主题插件当前的实时注入状态"
+  ]
+}

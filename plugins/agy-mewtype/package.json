@@ -1,0 +1,10 @@
+{
+  "name": "agy-mewtype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BanG Dream! Mugendai Mewtype (夢限大みゅーたいぷ) Cyber-Dream Theme Plugin for Antigravity",
+  "scripts": {
+    "install-plugin": "node scripts/install.mjs"
+  }
+}

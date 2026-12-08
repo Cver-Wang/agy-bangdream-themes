@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="mt-inf" x1="10" y1="20" x2="110" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#32d8ff"/>
+      <stop offset="50%" stop-color="#ff659c"/>
+      <stop offset="100%" stop-color="#ffe655"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="52" stroke="url(#mt-inf)" stroke-width="3" stroke-dasharray="10 5" opacity="0.72"/>
+  <path d="M26 60 C26 42, 46 42, 60 60 C74 78, 94 78, 94 60 C94 42, 74 42, 60 60 C46 78, 26 78, 26 60 Z"
+        stroke="url(#mt-inf)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 12 L63 23 L74 26 L63 29 L60 40 L57 29 L46 26 L57 23 Z" fill="#ffe655"/>
+  <path d="M60 80 L62.4 88.6 L71 91 L62.4 93.4 L60 102 L57.6 93.4 L49 91 L57.6 88.6 Z" fill="#32d8ff"/>
+</svg>

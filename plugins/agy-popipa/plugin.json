@@ -1,0 +1,12 @@
+{
+  "name": "agy-popipa",
+  "displayName": "星光璀璨 · Agy Poppin'Party",
+  "version": "1.1.2",
+  "description": "BanG Dream! Poppin'Party 星光少女乐队美学主题插件：星夜莓紫丝绒舞台、可动香澄星光 GIF 挂件、全员五人超分精绘一键切人、新建会话页 Poppin'Party 璀璨徽标与和弦贴纸、侧边栏动态思考图标，支持全量实时开关。",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "打开 Poppin'Party 主题设置面板，切换舞台立绘或香澄星光动图位置",
+    "调整 Poppin'Party 主题的星瓣飘落、音效或侧边栏思考动画",
+    "检查 Poppin'Party 主题插件当前的实时注入状态"
+  ]
+}

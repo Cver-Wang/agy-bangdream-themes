@@ -1,0 +1,28 @@
+{
+  "command": "C:\\Program Files\\nodejs\\node.exe",
+  "args": [
+    "--experimental-websocket",
+    "--no-warnings",
+    "main.mjs"
+  ],
+  "env": {
+    "NODE_USE_ENV_PROXY": "0"
+  },
+  "restart_policy": "always",
+  "display_name": "苍蓝蔷薇 · Roselia",
+  "description": "BanG Dream! Roselia 哥特少女乐队美学主题：丝绒蓝玫瑰舞台、可动友希那抱猫 GIF 挂件、新会话徽标音效与侧边栏动态思考图标。",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "苍蓝蔷薇 · Roselia",
+    "views": [
+      {
+        "title": "Roselia 主题设置",
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE"
+      }
+    ]
+  }
+}

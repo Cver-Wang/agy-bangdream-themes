@@ -1,0 +1,11 @@
+{
+  "name": "agy-roselia",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "BanG Dream! Roselia Gothic Girl-Band Theme Plugin for Google Antigravity Desktop.",
+  "scripts": {
+    "install-plugin": "node scripts/install.mjs",
+    "uninstall-plugin": "node scripts/install.mjs --uninstall"
+  }
+}

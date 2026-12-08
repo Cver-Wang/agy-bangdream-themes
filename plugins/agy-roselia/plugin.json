@@ -1,0 +1,12 @@
+{
+  "name": "agy-roselia",
+  "displayName": "苍蓝蔷薇 · Agy Roselia",
+  "version": "1.1.4",
+  "description": "BanG Dream! Roselia 哥特少女乐队美学主题插件：丝绒蓝玫瑰舞台背景、可动友希那抱猫 GIF 挂件、新建会话页 Roselia 徽标与成员贴纸音效、侧边栏动态思考图标，并提供全量独立开关控制面板。",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "打开 Roselia 主题设置面板，切换舞台立绘或抱猫动图位置",
+    "调整 Roselia 主题的音效、花瓣飘落或思考动画样式",
+    "检查 Roselia 主题插件当前的实时注入状态"
+  ]
+}
